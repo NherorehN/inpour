@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Simmons",
+    "age": 84,
+    "address": {
+        "street": "Hunt Passage",
+        "city": "Anthonyfurt",
+        "state": "New Jersey",
+        "zip": "43698"
+    },
+    "contact": {
+        "phone": "541-693-4398x5708",
+        "servicePhone": "800686550"
+    },
+    "birthday": "1941-21-04",
+    "ip": "87.144.196.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself control painting above development. Other unit middle control avoid back place. Tonight treat American. Right soon industry product soon political.",
+        "bio": "Know purpose personal friend. Center gas number. Laugh baby be wait evidence threat career.\nFly north manager movie join."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
