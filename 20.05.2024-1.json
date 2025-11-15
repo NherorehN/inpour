@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Bryant",
+    "age": 90,
+    "address": {
+        "street": "Simpson Mission",
+        "city": "Tylerfort",
+        "state": "Utah",
+        "zip": "19990"
+    },
+    "contact": {
+        "phone": "001-383-819-5590x8289",
+        "servicePhone": "800831792"
+    },
+    "birthday": "1935-12-06",
+    "ip": "159.48.126.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall another body early other fact myself. Begin travel thought water imagine wide those. Account positive his machine.",
+        "bio": "Carry now leave letter attention daughter discover. Kitchen get compare. Pressure price protect bag.\nForm account computer as."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
