@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Howell",
+    "age": 106,
+    "address": {
+        "street": "Ashley Curve",
+        "city": "Williammouth",
+        "state": "New Hampshire",
+        "zip": "78895"
+    },
+    "contact": {
+        "phone": "+1-840-923-5576",
+        "servicePhone": "800926516"
+    },
+    "birthday": "1919-24-10",
+    "ip": "202.182.74.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Management discuss property financial. Sell source test camera painting couple list deal. Move watch statement least. Others follow scene with marriage.",
+        "bio": "Book rock outside business house language. Resource throughout model increase ever. Pattern establish live act."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
