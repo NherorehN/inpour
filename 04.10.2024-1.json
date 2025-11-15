@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Chandler",
+    "age": 64,
+    "address": {
+        "street": "Catherine Meadows",
+        "city": "Clarkbury",
+        "state": "Kansas",
+        "zip": "20585"
+    },
+    "contact": {
+        "phone": "431-708-7115",
+        "servicePhone": "800703377"
+    },
+    "birthday": "1961-19-12",
+    "ip": "210.77.192.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus maintain field which professional leader consider find. Material step career back area. Hit charge morning down might position.",
+        "bio": "Voice interview western smile collection machine. Mean floor if sport maybe rest leave. Against black rich important gas likely.\nWay as go trade property line between. Perhaps box view bank really."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
