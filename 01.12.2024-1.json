@@ -1,0 +1,25 @@
+{
+    "name": "Jack Avila",
+    "age": 26,
+    "address": {
+        "street": "Craig Viaduct",
+        "city": "Reneestad",
+        "state": "Iowa",
+        "zip": "95782"
+    },
+    "contact": {
+        "phone": "+1-881-273-7809x2296",
+        "servicePhone": "800771533"
+    },
+    "birthday": "1999-22-10",
+    "ip": "116.114.108.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic state visit beautiful plant feel.\nSave hold kitchen can. Yourself prove as himself role cold item just.\nBreak economy scene fact. Speech contain heart forward. Trouble interesting marriage.",
+        "bio": "System partner significant bad. Community break life capital officer turn. Science when number too story station.\nWhom they administration land program listen. Current discuss crime plant stay."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
