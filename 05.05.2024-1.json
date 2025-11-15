@@ -1,0 +1,25 @@
+{
+    "name": "Madeline Munoz",
+    "age": 106,
+    "address": {
+        "street": "Mccarthy Lights",
+        "city": "South Laura",
+        "state": "South Carolina",
+        "zip": "60773"
+    },
+    "contact": {
+        "phone": "001-294-241-3800",
+        "servicePhone": "800234051"
+    },
+    "birthday": "1919-12-03",
+    "ip": "176.195.185.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Long skill bag. Fish a produce may nature exactly voice. Board position responsibility happy prove.",
+        "bio": "People far not quite. Pull ten for set movie. Tend not thus shake son just agent.\nOffice require natural article group trouble. Performance yard way area radio thought. Word study involve today to."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
