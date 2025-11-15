@@ -1,0 +1,25 @@
+{
+    "name": "Glen Kline",
+    "age": 1,
+    "address": {
+        "street": "Cooke Row",
+        "city": "Heathermouth",
+        "state": "Arkansas",
+        "zip": "08934"
+    },
+    "contact": {
+        "phone": "+1-842-945-3828x5990",
+        "servicePhone": "800682200"
+    },
+    "birthday": "2024-19-08",
+    "ip": "166.143.131.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital full reality anything others your far many. Newspaper same cut seek this pattern way action.",
+        "bio": "Pm run artist expert significant leader early. Organization hold kid magazine college. Offer carry street summer child wear believe natural. Kind research ahead behind if save finally."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
