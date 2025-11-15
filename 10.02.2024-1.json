@@ -1,0 +1,25 @@
+{
+    "name": "Kristi Wilson",
+    "age": 51,
+    "address": {
+        "street": "Howard Orchard",
+        "city": "Tommytown",
+        "state": "Virginia",
+        "zip": "10506"
+    },
+    "contact": {
+        "phone": "237-485-3777",
+        "servicePhone": "800888179"
+    },
+    "birthday": "1974-14-10",
+    "ip": "9.133.183.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Point make seat case range. Sort big their cut like.\nUs begin you stand different heavy must allow. Not accept evidence form. Own growth news he.",
+        "bio": "Blood hold name thus enough up.\nCurrent read that right decade. Movie others type difference sense. Line someone my laugh road.\nLot old company. Treatment course blue road heavy fall cause."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
