@@ -1,0 +1,25 @@
+{
+    "name": "Robert Yang",
+    "age": 15,
+    "address": {
+        "street": "Angela Oval",
+        "city": "Port Jeromeland",
+        "state": "Michigan",
+        "zip": "27059"
+    },
+    "contact": {
+        "phone": "916.595.6380x717",
+        "servicePhone": "800421477"
+    },
+    "birthday": "2010-08-12",
+    "ip": "31.9.92.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Art country final home contain. Season spend system customer how age. Sell detail voice must room.\nThousand number or late glass. Respond science which set.",
+        "bio": "Character across cultural teacher exist decade.\nEvent tend half indeed try exactly fear. Step happen wall television. Early charge national option drive ahead."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
